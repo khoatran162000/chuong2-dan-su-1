@@ -1,0 +1,422 @@
+[
+{
+"ID": 1,
+"CauHoi": "Mọi quan hệ xã hội phát sinh giữa các cá nhân, pháp nhân đều đương nhiên là quan hệ pháp luật dân sự, kể cả khi quan hệ đó không được quy phạm pháp luật dân sự điều chỉnh.",
+"DapAnDung": "Sai",
+"GiaiThich": "Quan hệ pháp luật dân sự không đồng nhất với mọi quan hệ xã hội. Một quan hệ chỉ trở thành quan hệ pháp luật dân sự khi thuộc phạm vi điều chỉnh của pháp luật dân sự và được pháp luật xác định quyền, nghĩa vụ của các chủ thể. Những quan hệ thuần túy đạo đức, tình cảm hoặc quan hệ thuộc ngành luật khác không đương nhiên là quan hệ pháp luật dân sự."
+},
+{
+"ID": 2,
+"CauHoi": "Quan hệ pháp luật dân sự chỉ hình thành sau khi có hành vi vi phạm quyền dân sự của một chủ thể.",
+"DapAnDung": "Sai",
+"GiaiThich": "Quan hệ pháp luật dân sự có thể phát sinh từ nhiều căn cứ hợp pháp như hợp đồng, hành vi pháp lý đơn phương, chiếm hữu tài sản, kết quả sáng tạo hoặc các căn cứ khác do pháp luật quy định. Vi phạm quyền chỉ là một trong những sự kiện có thể làm phát sinh quan hệ trách nhiệm hoặc bảo vệ quyền. Phần lớn quan hệ dân sự được xác lập bình thường trước khi có bất kỳ hành vi vi phạm nào."
+},
+{
+"ID": 3,
+"CauHoi": "Quan hệ pháp luật dân sự là quan hệ xã hội về tài sản hoặc nhân thân chịu sự điều chỉnh của pháp luật dân sự, trong đó quyền và nghĩa vụ của các bên được Nhà nước công nhận và bảo đảm thực hiện.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Giáo trình xác định quan hệ pháp luật dân sự là quan hệ xã hội được quy phạm pháp luật dân sự điều chỉnh. Nội dung của quan hệ gồm quyền dân sự và nghĩa vụ dân sự của các bên; khi cần thiết, việc thực hiện các quyền, nghĩa vụ này được bảo đảm bằng biện pháp cưỡng chế nhà nước. Tuy nhiên, cơ chế bảo đảm của Nhà nước không làm mất đi tính bình đẳng và tự do ý chí vốn có của quan hệ dân sự."
+},
+{
+"ID": 4,
+"CauHoi": "Ý chí của chủ thể là yếu tố quan trọng trong việc xác lập quan hệ dân sự, nhưng không phải mọi quan hệ dân sự đều đòi hỏi tất cả các bên phải có thỏa thuận từ trước.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Nhiều quan hệ dân sự phát sinh từ sự thỏa thuận như mua bán, thuê hoặc vay. Tuy nhiên, quan hệ bồi thường thiệt hại có thể phát sinh do hành vi trái pháp luật, còn quan hệ thừa kế phát sinh từ sự kiện người có tài sản chết mà không cần có hợp đồng giữa người để lại di sản và người thừa kế. Vì vậy, tính ý chí là đặc điểm quan trọng nhưng không thể hiểu thành yêu cầu phải có sự đồng thuận của mọi chủ thể trong mọi trường hợp."
+},
+{
+"ID": 5,
+"CauHoi": "Vì quyền và nghĩa vụ dân sự được Nhà nước bảo đảm bằng cưỡng chế nên quan hệ pháp luật dân sự cũng mang tính quyền uy và phục tùng giống quan hệ hành chính.",
+"DapAnDung": "Sai",
+"GiaiThich": "Biện pháp cưỡng chế chỉ là cơ chế bảo đảm cuối cùng khi quyền hoặc nghĩa vụ không được tôn trọng, không phải là căn cứ tạo ra địa vị cấp trên, cấp dưới giữa các bên. Trong quan hệ dân sự, các chủ thể bình đẳng về địa vị pháp lý và không bên nào được nhân danh quyền lực công để đơn phương áp đặt bên kia. Đây là điểm khác biệt căn bản với quan hệ hành chính mang tính mệnh lệnh, phục tùng."
+},
+{
+"ID": 6,
+"CauHoi": "Khi một cơ quan nhà nước vi phạm nghĩa vụ trong quan hệ dân sự mà mình đã xác lập với chủ thể khác, cơ quan đó không thể đơn phương dùng quyền lực quản lý để tự miễn trách nhiệm dân sự.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khi tham gia với tư cách chủ thể dân sự, cơ quan nhà nước đứng trong quan hệ bình đẳng với bên còn lại và phải thực hiện nghĩa vụ đã xác lập. Quyền lực quản lý hành chính không phải căn cứ để cơ quan đó tự xóa bỏ nghĩa vụ hoặc áp đặt hậu quả bất lợi cho đối tác. Việc miễn, thay đổi hoặc chấm dứt trách nhiệm phải dựa trên thỏa thuận hợp pháp hoặc căn cứ do pháp luật quy định."
+},
+{
+"ID": 7,
+"CauHoi": "Một quan hệ dân sự có thể phát sinh ngoài ý muốn của người có nghĩa vụ, chẳng hạn nghĩa vụ bồi thường phát sinh từ hành vi gây thiệt hại trái pháp luật.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Tự do ý chí thể hiện rõ nhất trong các quan hệ được xác lập bằng giao dịch, nhưng không phải căn cứ duy nhất làm phát sinh quan hệ dân sự. Khi một người gây thiệt hại và có đủ căn cứ trách nhiệm, pháp luật buộc người đó bồi thường dù họ không mong muốn trở thành bên có nghĩa vụ. Đây là trường hợp quan hệ dân sự phát sinh trực tiếp từ quy định pháp luật và sự kiện pháp lý."
+},
+{
+"ID": 8,
+"CauHoi": "Sự đền bù tương đương là đặc trưng phổ biến của quan hệ tài sản có đền bù nhưng không phải dấu hiệu bắt buộc của mọi quan hệ pháp luật dân sự.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Trong mua bán hoặc thuê tài sản, mỗi bên thường nhận một lợi ích vật chất tương ứng với lợi ích mình chuyển giao. Tuy nhiên, tặng cho không yêu cầu bên nhận phải hoàn trả lợi ích tương đương, còn thừa kế phát sinh do sự kiện người có tài sản chết. Quan hệ nhân thân cũng hướng trực tiếp tới giá trị tinh thần, nên không thể lấy sự đền bù ngang giá làm tiêu chí chung cho toàn bộ quan hệ dân sự."
+},
+{
+"ID": 9,
+"CauHoi": "Một quan hệ pháp luật dân sự hoàn chỉnh được phân tích thông qua ba thành phần cơ bản là chủ thể, khách thể và nội dung của quan hệ.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Giáo trình chia cấu trúc của quan hệ pháp luật dân sự thành ba yếu tố. Chủ thể là những người tham gia; khách thể là lợi ích mà họ hướng tới; nội dung là tổng hợp quyền và nghĩa vụ dân sự của các bên. Thiếu việc xác định một trong ba yếu tố này thì việc phân tích quan hệ sẽ không đầy đủ."
+},
+{
+"ID": 10,
+"CauHoi": "Chủ thể của quan hệ pháp luật dân sự là người tham gia quan hệ và có quyền, nghĩa vụ dân sự được xác định trong chính quan hệ đó.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Một người chỉ được gọi là chủ thể của một quan hệ pháp luật dân sự cụ thể khi họ đứng trong mối liên hệ pháp lý với chủ thể khác và mang quyền, nghĩa vụ tương ứng. Quyền hoặc nghĩa vụ có thể phát sinh trực tiếp từ pháp luật, từ giao dịch, từ quyết định có thẩm quyền hoặc từ sự kiện pháp lý khác. Không phải người có liên quan về mặt thực tế đều đương nhiên là chủ thể pháp lý của quan hệ."
+},
+{
+"ID": 11,
+"CauHoi": "Chỉ công dân Việt Nam mới có thể trở thành cá nhân tham gia quan hệ pháp luật dân sự được điều chỉnh bởi BLDS 2015.",
+"DapAnDung": "Sai",
+"GiaiThich": "Chủ thể là cá nhân có thể gồm công dân Việt Nam, người nước ngoài và người không quốc tịch. Việc xác định quyền, nghĩa vụ cụ thể của người nước ngoài hoặc người không quốc tịch còn phụ thuộc quy định của BLDS, luật liên quan và điều ước quốc tế. Quốc tịch Việt Nam không phải điều kiện chung duy nhất để một cá nhân trở thành chủ thể dân sự."
+},
+{
+"ID": 12,
+"CauHoi": "Người không quốc tịch cư trú tại Việt Nam hoàn toàn bị loại khỏi các quan hệ pháp luật dân sự vì không thuộc về bất kỳ quốc gia nào.",
+"DapAnDung": "Sai",
+"GiaiThich": "Không có quốc tịch không đồng nghĩa với không có tư cách chủ thể dân sự. BLDS 2015 thừa nhận cá nhân là chủ thể của quan hệ dân sự và còn quy định quyền của người không quốc tịch cư trú, sinh sống trên lãnh thổ Việt Nam được bảo đảm theo luật. Họ vẫn có thể có quyền nhân thân, quyền tài sản và tham gia giao dịch trong phạm vi pháp luật cho phép."
+},
+{
+"ID": 13,
+"CauHoi": "Một cá nhân có thể là người có quyền trong quan hệ sở hữu hoặc quan hệ nhân thân dù việc trực tiếp xác lập, thực hiện một giao dịch cụ thể của người đó phải thông qua người đại diện.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Cần phân biệt khả năng có quyền, nghĩa vụ với khả năng tự mình bằng hành vi xác lập, thực hiện quyền, nghĩa vụ. Trẻ nhỏ hoặc người mất năng lực hành vi dân sự vẫn có thể là chủ sở hữu, người thừa kế hoặc người có quyền nhân thân. Trong trường hợp pháp luật yêu cầu, người đại diện chỉ thay họ xác lập, thực hiện giao dịch chứ không trở thành người sở hữu quyền đó."
+},
+{
+"ID": 14,
+"CauHoi": "Năng lực chủ thể của cá nhân chỉ bao gồm năng lực hành vi dân sự, không bao gồm năng lực pháp luật dân sự.",
+"DapAnDung": "Sai",
+"GiaiThich": "Theo cách trình bày của giáo trình, năng lực chủ thể của cá nhân bao gồm năng lực pháp luật dân sự và năng lực hành vi dân sự. Năng lực pháp luật là khả năng có quyền, nghĩa vụ; năng lực hành vi là khả năng bằng hành vi của mình xác lập, thực hiện quyền, nghĩa vụ. Hai yếu tố có nội dung và thời điểm biểu hiện khác nhau nhưng cùng cần được xem xét khi xác định tư cách tham gia quan hệ."
+},
+{
+"ID": 15,
+"CauHoi": "Người chưa đủ sáu tuổi không thể là chủ thể của bất kỳ quan hệ pháp luật dân sự nào vì giao dịch của người này phải do người đại diện theo pháp luật xác lập, thực hiện.",
+"DapAnDung": "Sai",
+"GiaiThich": "Việc phải giao dịch thông qua người đại diện không làm mất khả năng có quyền và nghĩa vụ của người chưa đủ sáu tuổi. Người này vẫn có thể có tài sản, được hưởng thừa kế, được bồi thường hoặc có các quyền nhân thân. Quy định tại Điều 21 BLDS 2015 chỉ giới hạn cách thức xác lập, thực hiện giao dịch, không xóa bỏ tư cách người có quyền, nghĩa vụ."
+},
+{
+"ID": 16,
+"CauHoi": "Người từ đủ sáu tuổi đến chưa đủ mười lăm tuổi phải được người đại diện theo pháp luật đồng ý khi xác lập, thực hiện giao dịch, trừ giao dịch phục vụ nhu cầu sinh hoạt hằng ngày phù hợp với lứa tuổi.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 3 Điều 21 BLDS 2015 đặt ra cơ chế đồng ý của người đại diện để bảo vệ người chưa thành niên trong nhóm tuổi này. Ngoại lệ dành cho các giao dịch sinh hoạt hằng ngày phù hợp với lứa tuổi, chẳng hạn mua đồ dùng học tập có giá trị thông thường. Không thể mở rộng ngoại lệ sang mọi giao dịch chỉ vì người chưa thành niên có tiền hoặc tài sản riêng."
+},
+{
+"ID": 17,
+"CauHoi": "Người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi về nguyên tắc có thể tự mình xác lập, thực hiện giao dịch, nhưng giao dịch liên quan đến bất động sản, động sản phải đăng ký hoặc trường hợp luật quy định vẫn cần sự đồng ý của người đại diện.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 4 Điều 21 BLDS 2015 trao phạm vi tự chủ rộng hơn cho người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi. Tuy nhiên, do rủi ro và giá trị lớn, giao dịch về bất động sản, động sản phải đăng ký và giao dịch khác do luật quy định phải có sự đồng ý của người đại diện theo pháp luật. Vì vậy, nhóm tuổi này chưa hoàn toàn có năng lực hành vi như người thành niên đầy đủ."
+},
+{
+"ID": 18,
+"CauHoi": "Mọi người từ đủ mười tám tuổi trở lên đều mặc nhiên có năng lực hành vi dân sự đầy đủ và không thể bị đặt vào bất kỳ ngoại lệ nào.",
+"DapAnDung": "Sai",
+"GiaiThich": "Người thành niên về nguyên tắc có năng lực hành vi dân sự đầy đủ, nhưng BLDS 2015 quy định các ngoại lệ đối với người mất năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi và người bị hạn chế năng lực hành vi dân sự. Các tình trạng này phải được xác định theo điều kiện và thủ tục luật định, thường gắn với quyết định của Tòa án. Vì vậy, tuổi thành niên không phải tiêu chí duy nhất."
+},
+{
+"ID": 19,
+"CauHoi": "Giao dịch dân sự của người bị Tòa án tuyên bố mất năng lực hành vi dân sự phải do người đại diện theo pháp luật xác lập, thực hiện.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 2 Điều 22 BLDS 2015 quy định rõ cơ chế đại diện đối với người mất năng lực hành vi dân sự. Người đại diện thực hiện giao dịch vì lợi ích của người được đại diện và trong phạm vi pháp luật cho phép. Người mất năng lực hành vi dân sự vẫn có thể là người có quyền, nghĩa vụ nhưng không tự mình xác lập, thực hiện giao dịch."
+},
+{
+"ID": 20,
+"CauHoi": "Người có khó khăn trong nhận thức, làm chủ hành vi luôn bị áp dụng chế độ pháp lý giống hệt người mất năng lực hành vi dân sự.",
+"DapAnDung": "Sai",
+"GiaiThich": "Hai tình trạng này được BLDS 2015 điều chỉnh riêng. Đối với người có khó khăn trong nhận thức, làm chủ hành vi, Tòa án chỉ định người giám hộ và xác định cụ thể quyền, nghĩa vụ của người giám hộ theo mức độ cần hỗ trợ. Họ không đương nhiên mất toàn bộ khả năng tự mình tham gia mọi quan hệ như trường hợp bị tuyên bố mất năng lực hành vi dân sự."
+},
+{
+"ID": 21,
+"CauHoi": "Một tổ chức được công nhận là pháp nhân chỉ khi đáp ứng đồng thời các điều kiện về thành lập hợp pháp, cơ cấu tổ chức, tài sản độc lập và khả năng nhân danh mình tham gia quan hệ pháp luật độc lập.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Điều 74 BLDS 2015 quy định bốn nhóm điều kiện cơ bản và các điều kiện này phải được đáp ứng đồng thời. Tổ chức phải được thành lập hợp pháp, có cơ cấu theo luật, có tài sản độc lập và tự chịu trách nhiệm bằng tài sản đó, đồng thời có thể nhân danh chính mình tham gia quan hệ pháp luật. Chỉ có tên gọi, con dấu hoặc mã số thuế chưa đủ để kết luận có tư cách pháp nhân."
+},
+{
+"ID": 22,
+"CauHoi": "Khi hộ gia đình, tổ hợp tác hoặc tổ chức khác không có tư cách pháp nhân tham gia quan hệ dân sự, chính tổ chức đó luôn là một chủ thể độc lập duy nhất, còn các thành viên không phải là chủ thể.",
+"DapAnDung": "Sai",
+"GiaiThich": "Điều 101 BLDS 2015 xác định các thành viên mới là chủ thể tham gia xác lập, thực hiện giao dịch hoặc họ có thể ủy quyền cho người đại diện. Việc ủy quyền về nguyên tắc phải lập thành văn bản, trừ khi có thỏa thuận khác. Thành viên tự xác lập quan hệ mà không được các thành viên khác ủy quyền thì chính người đó là chủ thể của quan hệ do mình xác lập."
+},
+{
+"ID": 23,
+"CauHoi": "Khách thể của quan hệ pháp luật dân sự là lợi ích vật chất hoặc tinh thần mà các chủ thể hướng tới và mong muốn đạt được khi tham gia quan hệ.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Giáo trình sử dụng khái niệm khách thể để chỉ lợi ích mà hành vi của các bên nhằm thỏa mãn. Lợi ích đó có thể là tài sản, giá trị kinh tế, kết quả công việc hoặc giá trị tinh thần như danh dự, uy tín. Khách thể giúp giải thích vì sao các chủ thể xác lập và thực hiện quan hệ pháp luật."
+},
+{
+"ID": 24,
+"CauHoi": "Khách thể và đối tượng của quan hệ pháp luật dân sự luôn là hai thuật ngữ hoàn toàn đồng nhất, có thể thay thế cho nhau trong mọi trường hợp.",
+"DapAnDung": "Sai",
+"GiaiThich": "Giáo trình phân biệt khách thể là lợi ích mà chủ thể hướng tới, còn đối tượng là tài sản hoặc công việc mà các bên tác động vào. Trong một số quan hệ hai yếu tố có thể trùng nhau, nhưng trong nhiều quan hệ chúng khác nhau. Việc mua bán chẳng hạn có tài sản là đối tượng, còn lợi ích và hành vi chuyển giao, thanh toán là những yếu tố mà các bên hướng tới."
+},
+{
+"ID": 25,
+"CauHoi": "Trong quan hệ mua bán, tài sản mua bán có thể được xác định là đối tượng của quan hệ, còn các bên hướng tới việc chuyển giao tài sản, chuyển quyền sở hữu và thanh toán để đạt lợi ích của mình.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Bên mua tác động vào quan hệ để nhận tài sản và quyền sở hữu; bên bán hướng tới việc nhận tiền. Tài sản là đối tượng trực tiếp được chuyển dịch, trong khi hành vi giao tài sản, chuyển quyền và trả tiền là phương thức làm cho lợi ích của mỗi bên được hiện thực hóa. Ví dụ này cho thấy đối tượng và khách thể không phải lúc nào cũng trùng nhau."
+},
+{
+"ID": 26,
+"CauHoi": "Trong quan hệ sở hữu, tài sản có thể đồng thời là đối tượng mà chủ sở hữu tác động và là lợi ích vật chất mà chủ sở hữu hướng tới.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Chủ sở hữu thực hiện quyền chiếm hữu, sử dụng và định đoạt trực tiếp đối với tài sản. Chính tài sản vừa là cái bị tác động, vừa chứa đựng lợi ích vật chất mà chủ sở hữu muốn khai thác và bảo vệ. Đây là trường hợp giáo trình dùng để minh họa khả năng đối tượng và khách thể của quan hệ trùng nhau."
+},
+{
+"ID": 27,
+"CauHoi": "Mọi bộ phận của thế giới vật chất, kể cả không khí hoặc nước đại dương mà con người không thể nắm giữ và chi phối, đều là tài sản theo Điều 105 BLDS 2015.",
+"DapAnDung": "Sai",
+"GiaiThich": "Điều 105 liệt kê tài sản gồm vật, tiền, giấy tờ có giá và quyền tài sản, nhưng một vật chỉ có ý nghĩa là tài sản khi có thể trở thành đối tượng của quyền và được con người kiểm soát trong điều kiện pháp lý, thực tế nhất định. Những yếu tố tự nhiên không thể nắm giữ, chi phối như không khí tự do hoặc nước đại dương nói chung không đương nhiên là tài sản riêng của một chủ thể. Cần phân biệt vật chất trong tự nhiên với tài sản pháp lý."
+},
+{
+"ID": 28,
+"CauHoi": "Tiền được coi là tài sản chỉ khi bản thân vật liệu làm ra đồng tiền có giá trị tương đương với mệnh giá ghi trên đó.",
+"DapAnDung": "Sai",
+"GiaiThich": "Giá trị pháp lý của tiền không phụ thuộc vào giá trị vật liệu cấu thành. Tiền do Nhà nước phát hành, được xác định giá trị bằng mệnh giá và phải đang có giá trị lưu hành. Vì vậy, một tờ tiền giấy vẫn là tài sản dù chi phí hoặc giá trị vật liệu của nó thấp hơn nhiều so với mệnh giá."
+},
+{
+"ID": 29,
+"CauHoi": "Bất kỳ giấy tờ nào có thể bán được hoặc có ghi một số tiền đều đương nhiên là giấy tờ có giá.",
+"DapAnDung": "Sai",
+"GiaiThich": "Giấy tờ có giá là loại tài sản đặc biệt được phát hành theo trình tự, thủ tục và điều kiện do pháp luật quy định, trong đó quyền tài sản được thể hiện trên giấy tờ. Cổ phiếu, trái phiếu, kỳ phiếu hoặc séc có thể là ví dụ tùy quy định pháp luật. Một giấy biên nhận, hóa đơn hoặc giấy viết tay có ghi số tiền không vì thế tự động trở thành giấy tờ có giá."
+},
+{
+"ID": 30,
+"CauHoi": "Quyền sử dụng đất được BLDS 2015 ghi nhận là một loại quyền tài sản vì có thể trị giá được bằng tiền.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Điều 115 BLDS 2015 xác định quyền tài sản là quyền trị giá được bằng tiền và nêu rõ quyền sử dụng đất là một ví dụ. Quyền này không phải là vật hữu hình nhưng có giá trị kinh tế và có thể trở thành đối tượng của các giao dịch trong điều kiện luật đất đai cho phép. Vì vậy, tài sản không chỉ bao gồm các vật có thể cầm nắm."
+},
+{
+"ID": 31,
+"CauHoi": "Đối tượng của nghĩa vụ có thể là tài sản, công việc phải thực hiện hoặc công việc không được thực hiện, nhưng phải được xác định.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Điều 276 BLDS 2015 quy định ba dạng đối tượng của nghĩa vụ và yêu cầu đối tượng phải được xác định. Nếu không thể xác định bên có nghĩa vụ phải giao cái gì, làm gì hoặc không được làm gì thì không có căn cứ rõ ràng để thực hiện hay đánh giá vi phạm. Việc xác định có thể trực tiếp ngay khi phát sinh hoặc theo tiêu chí đủ rõ để xác định về sau."
+},
+{
+"ID": 32,
+"CauHoi": "Lợi ích vật chất trong quan hệ dân sự chỉ tồn tại khi một bên nhận được vật, tiền hoặc giấy tờ có giá; kết quả của một công việc hoặc dịch vụ không thể là lợi ích vật chất.",
+"DapAnDung": "Sai",
+"GiaiThich": "Lợi ích vật chất có thể được thể hiện bằng tài sản hoặc bằng kết quả của một công việc. Trong hợp đồng xây dựng, chủ công trình hướng tới công trình được hoàn thành, còn bên xây dựng hướng tới tiền công; trong hợp đồng biểu diễn có thù lao, bên tổ chức hướng tới kết quả biểu diễn. Vì vậy, công việc và kết quả công việc vẫn có thể mang giá trị kinh tế rõ ràng."
+},
+{
+"ID": 33,
+"CauHoi": "Danh dự, nhân phẩm của cá nhân và uy tín của pháp nhân có thể là lợi ích tinh thần được pháp luật dân sự bảo vệ.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Quan hệ nhân thân hướng tới những giá trị tinh thần của chủ thể. Đối với cá nhân, đó có thể là họ tên, hình ảnh, danh dự, nhân phẩm; đối với pháp nhân, uy tín và tên gọi có ý nghĩa quan trọng trong tổ chức, hoạt động. Khi các giá trị này bị xâm phạm, chủ thể có thể yêu cầu chấm dứt hành vi, cải chính, xin lỗi, bồi thường hoặc áp dụng biện pháp bảo vệ khác theo luật."
+},
+{
+"ID": 34,
+"CauHoi": "Quan hệ pháp luật dân sự có khách thể là lợi ích tinh thần thì tuyệt đối không thể làm phát sinh hoặc gắn với bất kỳ lợi ích vật chất nào.",
+"DapAnDung": "Sai",
+"GiaiThich": "Giá trị tinh thần là lợi ích trực tiếp của quan hệ nhân thân, nhưng việc khai thác hoặc xâm phạm giá trị đó có thể làm phát sinh quan hệ tài sản. Chẳng hạn, sử dụng hình ảnh vì mục đích thương mại có thể gắn với thù lao; xâm phạm danh dự có thể dẫn đến bồi thường. Sự liên hệ với tài sản không làm mất bản chất nhân thân của quan hệ ban đầu."
+},
+{
+"ID": 35,
+"CauHoi": "Nội dung của quan hệ pháp luật dân sự là tổng hợp các quyền dân sự và nghĩa vụ dân sự của những chủ thể tham gia quan hệ đó.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Quyền và nghĩa vụ tạo nên mối liên hệ pháp lý giữa các bên. Quyền của một bên thường tương ứng với nghĩa vụ của bên kia, nhưng cách cấu trúc cụ thể phụ thuộc loại quan hệ. Xác định nội dung giúp biết chủ thể được phép làm gì, có thể yêu cầu gì và bắt buộc phải thực hiện hoặc kiềm chế hành vi nào."
+},
+{
+"ID": 36,
+"CauHoi": "Trong mọi quan hệ pháp luật dân sự, một bên chỉ có quyền còn bên kia chỉ có nghĩa vụ, không bao giờ có trường hợp mỗi bên vừa có quyền vừa có nghĩa vụ.",
+"DapAnDung": "Sai",
+"GiaiThich": "Một số quan hệ có cấu trúc một bên chủ yếu có quyền và bên kia có nghĩa vụ, nhưng phần lớn quan hệ hợp đồng là quan hệ song vụ. Trong mua bán, bên bán có quyền nhận tiền và nghĩa vụ giao tài sản; bên mua có quyền nhận tài sản và nghĩa vụ trả tiền. Do đó, quyền và nghĩa vụ thường tồn tại đan xen, đối ứng giữa các bên."
+},
+{
+"ID": 37,
+"CauHoi": "Quyền của một bên trong quan hệ dân sự thường được thỏa mãn thông qua việc bên kia thực hiện nghĩa vụ tương ứng.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Trong quan hệ nghĩa vụ, quyền yêu cầu của bên có quyền chỉ được hiện thực hóa khi bên có nghĩa vụ giao tài sản, trả tiền, thực hiện hoặc không thực hiện công việc. Ví dụ, quyền nhận hàng của bên mua tương ứng với nghĩa vụ giao hàng của bên bán. Mối tương quan này cho thấy quyền và nghĩa vụ là hai mặt của nội dung quan hệ."
+},
+{
+"ID": 38,
+"CauHoi": "Quyền dân sự trong một quan hệ cụ thể là xử sự được pháp luật cho phép, còn nghĩa vụ dân sự là xử sự bắt buộc đối với chủ thể có nghĩa vụ.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Người có quyền được lựa chọn thực hiện quyền trong phạm vi pháp luật, trong khi người có nghĩa vụ phải thực hiện đúng yêu cầu đã phát sinh từ thỏa thuận, pháp luật hoặc quyết định có thẩm quyền. Sự khác biệt này không có nghĩa quyền được sử dụng tùy tiện; người có quyền vẫn bị giới hạn bởi nguyên tắc không lạm dụng quyền. Nghĩa vụ không được thực hiện có thể làm phát sinh trách nhiệm dân sự."
+},
+{
+"ID": 39,
+"CauHoi": "Trong quan hệ vật quyền, những chủ thể có nghĩa vụ thường không được xác định cụ thể từ trước mà có nghĩa vụ chung là tôn trọng, không xâm phạm quyền của người có vật quyền.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Vật quyền gắn với một tài sản và có hiệu lực đối kháng với các chủ thể khác theo phạm vi pháp luật quy định. Chủ sở hữu hoặc người có quyền khác đối với tài sản được xác định, còn những người khác có nghĩa vụ không cản trở, chiếm giữ hoặc xâm phạm trái pháp luật. Chỉ khi có người cụ thể vi phạm thì quan hệ trách nhiệm giữa các bên mới được cá thể hóa."
+},
+{
+"ID": 40,
+"CauHoi": "Khi chủ sở hữu cho người khác thuê tài sản, quan hệ sở hữu tuyệt đối đối với tài sản có thể cùng tồn tại với quan hệ thuê tài sản mang tính tương đối giữa bên cho thuê và bên thuê.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Việc cho thuê không đương nhiên làm chấm dứt quyền sở hữu của bên cho thuê. Đối với mọi chủ thể khác, quyền sở hữu vẫn được tôn trọng như một quan hệ tuyệt đối; đồng thời, hợp đồng thuê làm phát sinh quyền và nghĩa vụ cụ thể giữa hai bên. Một tài sản vì thế có thể liên quan đồng thời đến nhiều quan hệ pháp luật được phân loại khác nhau."
+},
+{
+"ID": 41,
+"CauHoi": "Trong quan hệ trái quyền, nghĩa vụ thực hiện yêu cầu chỉ thuộc về chủ thể đã được xác định theo căn cứ phát sinh nghĩa vụ, không phải nghĩa vụ chung của toàn xã hội.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Bên cho vay chỉ có thể yêu cầu bên vay hoặc chủ thể đã nhận nghĩa vụ hợp pháp thực hiện việc trả nợ. Những người không tham gia và không có căn cứ kế thừa, bảo lãnh hoặc nhận chuyển giao nghĩa vụ không phải là bên có nghĩa vụ. Đây là điểm khác với quan hệ tuyệt đối, nơi tất cả chủ thể khác đều có nghĩa vụ chung không xâm phạm."
+},
+{
+"ID": 42,
+"CauHoi": "Nghĩa vụ không được thực hiện một công việc vẫn là một bộ phận của nội dung quan hệ pháp luật dân sự dù biểu hiện của việc thực hiện nghĩa vụ là sự kiềm chế, không hành động.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Điều 274 và Điều 276 BLDS 2015 thừa nhận nghĩa vụ có thể là công việc phải thực hiện hoặc không được thực hiện. Chẳng hạn, một bên có thể cam kết không tiết lộ thông tin hoặc không cản trở việc sử dụng tài sản. Việc không hành động trong trường hợp này không phải trạng thái không có nghĩa vụ mà chính là cách thực hiện nghĩa vụ."
+},
+{
+"ID": 43,
+"CauHoi": "Nếu đối tượng của nghĩa vụ hoàn toàn không thể xác định thì nghĩa vụ vẫn phát sinh đầy đủ và Tòa án luôn có thể tự lựa chọn một đối tượng thay thế.",
+"DapAnDung": "Sai",
+"GiaiThich": "Khoản 2 Điều 276 BLDS 2015 yêu cầu đối tượng nghĩa vụ phải được xác định. Khi không biết phải giao tài sản nào, thực hiện công việc gì hoặc kiềm chế hành vi nào thì không thể xác định chuẩn mực thực hiện và vi phạm. Tòa án có thể giải thích thỏa thuận theo luật nhưng không được tùy ý tạo ra một đối tượng mà các bên và pháp luật không xác lập."
+},
+{
+"ID": 44,
+"CauHoi": "Nghĩa vụ dân sự không tồn tại vĩnh viễn mà có thể chấm dứt khi đã được hoàn thành, khi bên có quyền miễn thực hiện hoặc khi có căn cứ chấm dứt khác do pháp luật quy định.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Giáo trình nhấn mạnh nghĩa vụ là xử sự bắt buộc cho đến khi có căn cứ chấm dứt. Việc thực hiện đầy đủ là căn cứ phổ biến; ngoài ra, nghĩa vụ có thể chấm dứt do miễn nghĩa vụ, bù trừ, thay thế, hợp nhất chủ thể hoặc căn cứ khác theo luật. Nếu chưa có căn cứ chấm dứt, bên có nghĩa vụ không được tự coi mình đã hết trách nhiệm."
+},
+{
+"ID": 45,
+"CauHoi": "Căn cứ vào khách thể, quan hệ pháp luật dân sự được chia thành quan hệ tài sản và quan hệ nhân thân.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Quan hệ tài sản hướng tới lợi ích vật chất, còn quan hệ nhân thân hướng tới giá trị tinh thần của cá nhân hoặc tổ chức. Đây là cách phân loại dựa trên loại lợi ích mà chủ thể muốn đạt được hoặc bảo vệ. Hai nhóm có thể liên hệ với nhau nhưng không vì thế mà mất đi tiêu chí phân biệt cơ bản."
+},
+{
+"ID": 46,
+"CauHoi": "Quan hệ tài sản chỉ có thể có khách thể là vật hữu hình, không bao gồm tiền, quyền tài sản hoặc kết quả của công việc.",
+"DapAnDung": "Sai",
+"GiaiThich": "Lợi ích vật chất trong quan hệ tài sản có phạm vi rộng. Nó có thể được thể hiện bằng vật, tiền, giấy tờ có giá, quyền tài sản hoặc kết quả công việc có giá trị kinh tế. Điều 105 và Điều 115 BLDS 2015 cũng cho thấy khái niệm tài sản không bị giới hạn ở vật hữu hình."
+},
+{
+"ID": 47,
+"CauHoi": "Hợp đồng biểu diễn phục vụ một sự kiện cá nhân nhưng có thù lao vẫn có thể làm phát sinh quan hệ tài sản.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Mục đích của sự kiện có thể mang tính tinh thần hoặc cá nhân, nhưng quan hệ hợp đồng giữa bên thuê và bên biểu diễn vẫn gắn với công việc có giá trị kinh tế và khoản thù lao. Bên thuê hướng tới kết quả biểu diễn, còn bên biểu diễn hướng tới tiền công. Vì vậy, việc sự kiện là sinh nhật hoặc ngày cưới không làm hợp đồng mất tính chất tài sản."
+},
+{
+"ID": 48,
+"CauHoi": "Quan hệ nhân thân chỉ là mối quan hệ nội tâm của người có quyền nên không đặt ra nghĩa vụ pháp lý đối với bất kỳ chủ thể nào khác.",
+"DapAnDung": "Sai",
+"GiaiThich": "Quan hệ nhân thân là quan hệ pháp luật giữa người có quyền nhân thân và các chủ thể khác. Người có quyền được thực hiện, bảo vệ giá trị nhân thân của mình; các chủ thể còn lại có nghĩa vụ tôn trọng, không xâm phạm. Chính nghĩa vụ chung này làm quan hệ nhân thân trở thành quan hệ pháp luật chứ không chỉ là trạng thái tâm lý cá nhân."
+},
+{
+"ID": 49,
+"CauHoi": "Trong quan hệ pháp luật dân sự tuyệt đối, chủ thể có quyền được xác định cụ thể còn bên có nghĩa vụ là tất cả các chủ thể khác và nghĩa vụ chủ yếu là không xâm phạm quyền.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Quan hệ tuyệt đối chỉ đích danh người có quyền, chẳng hạn chủ sở hữu hoặc người có quyền nhân thân. Những người còn lại không cần liệt kê từng cá nhân nhưng đều phải tôn trọng quyền và không thực hiện hành vi cản trở, xâm phạm. Khi có người vi phạm, từ nghĩa vụ chung sẽ phát sinh quan hệ trách nhiệm cụ thể với người đó."
+},
+{
+"ID": 50,
+"CauHoi": "Trong quan hệ pháp luật dân sự tương đối, cả chủ thể có quyền và chủ thể có nghĩa vụ đều được xác định trước hoặc có thể xác định cụ thể.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Quan hệ tương đối tồn tại trong phạm vi giữa những chủ thể nhất định. Hợp đồng vay chẳng hạn xác định ai là bên cho vay, ai là bên vay, ai có quyền đòi nợ và ai phải trả nợ. Nếu có người thứ ba tham gia bảo lãnh thì người đó cũng là chủ thể được xác định cụ thể trong phạm vi quan hệ liên quan."
+},
+{
+"ID": 51,
+"CauHoi": "Quan hệ sở hữu là quan hệ tương đối vì chủ sở hữu có thể xác định trước từng người phải tôn trọng quyền sở hữu của mình.",
+"DapAnDung": "Sai",
+"GiaiThich": "Quan hệ sở hữu điển hình là quan hệ tuyệt đối. Chủ sở hữu được xác định, còn nghĩa vụ tôn trọng quyền sở hữu thuộc về tất cả các chủ thể khác chứ không phải một danh sách người đã được chỉ định trước. Chỉ khi có người cụ thể xâm phạm tài sản thì mới phát sinh thêm quan hệ trách nhiệm tương đối giữa chủ sở hữu và người vi phạm."
+},
+{
+"ID": 52,
+"CauHoi": "Quan hệ cho vay là quan hệ tuyệt đối vì bên cho vay có thể yêu cầu bất kỳ người nào trong xã hội trả khoản nợ của bên vay.",
+"DapAnDung": "Sai",
+"GiaiThich": "Quyền đòi nợ chỉ hướng tới bên vay hoặc chủ thể khác đã nhận nghĩa vụ hợp pháp như người bảo lãnh. Bên cho vay không thể yêu cầu một người hoàn toàn không liên quan trả nợ. Vì cả bên có quyền và bên có nghĩa vụ được xác định nên quan hệ cho vay là quan hệ tương đối."
+},
+{
+"ID": 53,
+"CauHoi": "Quan hệ sở hữu và quan hệ nhân thân đều có thể là quan hệ tuyệt đối, nhưng chỉ quan hệ sở hữu mới là quan hệ vật quyền vì quyền trong đó gắn với tài sản.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Tiêu chí tuyệt đối, tương đối dựa vào mức độ xác định của chủ thể có nghĩa vụ, còn tiêu chí vật quyền, trái quyền dựa vào cách thức thực hiện quyền. Quyền sở hữu gắn với tài sản và được thực hiện trực tiếp nên vừa có tính tuyệt đối vừa thuộc vật quyền. Quyền nhân thân cũng được mọi chủ thể khác tôn trọng nhưng không phải vật quyền vì khách thể của nó là giá trị tinh thần."
+},
+{
+"ID": 54,
+"CauHoi": "Một quan hệ mua bán không thể đồng thời được xác định là quan hệ tương đối và quan hệ trái quyền vì mỗi quan hệ chỉ được xếp vào một loại duy nhất.",
+"DapAnDung": "Sai",
+"GiaiThich": "Các cách phân loại dựa trên tiêu chí khác nhau nên có thể cùng áp dụng cho một quan hệ. Xét tính xác định của chủ thể, mua bán là quan hệ tương đối giữa bên mua và bên bán; xét cách thức thực hiện quyền, mỗi bên thực hiện quyền thông qua yêu cầu bên kia giao tài sản hoặc trả tiền nên đó là quan hệ trái quyền. Việc xếp loại đồng thời không tạo mâu thuẫn."
+},
+{
+"ID": 55,
+"CauHoi": "Sự kiện pháp lý là sự kiện xảy ra trong đời sống thực tế mà pháp luật dự liệu sẽ làm phát sinh, thay đổi hoặc chấm dứt một hay nhiều quan hệ pháp luật dân sự.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Không phải bản thân mọi biến cố đều có ý nghĩa pháp lý; ý nghĩa đó xuất hiện khi quy phạm pháp luật gắn với biến cố một hậu quả cụ thể. Khi sự kiện xảy ra, quyền và nghĩa vụ có thể được xác lập, biến đổi hoặc chấm dứt. Sự kiện pháp lý vì thế là cầu nối giữa quy phạm pháp luật và quan hệ dân sự cụ thể."
+},
+{
+"ID": 56,
+"CauHoi": "Bất kỳ sự kiện nào xảy ra trong đời sống cũng là sự kiện pháp lý, dù pháp luật không gắn với sự kiện đó bất kỳ hậu quả nào.",
+"DapAnDung": "Sai",
+"GiaiThich": "Một sự kiện thông thường chỉ trở thành sự kiện pháp lý khi pháp luật dự liệu hậu quả pháp lý. Việc trời đổi màu, một người thay đổi sở thích hoặc một cuộc gặp ngẫu nhiên có thể không làm phát sinh quyền, nghĩa vụ nào. Yếu tố quyết định là sự liên hệ giữa sự kiện và quy định pháp luật chứ không phải chỉ việc sự kiện đã xảy ra."
+},
+{
+"ID": 57,
+"CauHoi": "Một sự kiện pháp lý có thể đồng thời làm chấm dứt quan hệ này và làm phát sinh quan hệ khác.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Cái chết của một người là ví dụ rõ ràng: tư cách chủ thể của người đó chấm dứt, quan hệ hôn nhân chấm dứt và thời điểm mở thừa kế phát sinh. Điều 611 BLDS 2015 xác định thời điểm mở thừa kế là thời điểm người có tài sản chết. Vì vậy, không nên giả định mỗi sự kiện chỉ tạo ra một hậu quả pháp lý duy nhất."
+},
+{
+"ID": 58,
+"CauHoi": "Một hậu quả pháp lý dân sự luôn chỉ cần một sự kiện đơn lẻ, không bao giờ đòi hỏi sự kết hợp của nhiều sự kiện pháp lý.",
+"DapAnDung": "Sai",
+"GiaiThich": "Có hậu quả chỉ phát sinh khi một tập hợp sự kiện cùng tồn tại. Chẳng hạn, thừa kế theo di chúc đòi hỏi có di chúc hợp pháp và có sự kiện người để lại di sản chết; trong từng trường hợp còn phải xem xét người thừa kế có đủ điều kiện hưởng hay không. Tập hợp nhiều sự kiện như vậy thường được gọi là cấu thành sự kiện pháp lý."
+},
+{
+"ID": 59,
+"CauHoi": "Xét theo nguồn gốc phát sinh, sự kiện pháp lý có thể được chia thành hành vi pháp lý của con người và sự biến pháp lý.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Hành vi pháp lý bắt nguồn từ xử sự của chủ thể, còn sự biến pháp lý chủ yếu bắt nguồn từ tự nhiên hoặc diễn biến vượt ra ngoài sự kiểm soát, mong muốn của con người. Cả hai chỉ có ý nghĩa pháp lý khi pháp luật gắn với chúng hậu quả nhất định. Cách phân loại này giúp xác định vai trò ý chí của con người đối với sự kiện."
+},
+{
+"ID": 60,
+"CauHoi": "Hành vi pháp lý chỉ bao gồm hành vi hợp pháp; hành vi trái pháp luật không thể là căn cứ làm phát sinh quan hệ dân sự.",
+"DapAnDung": "Sai",
+"GiaiThich": "Hành vi pháp lý có thể hợp pháp hoặc bất hợp pháp. Giao kết hợp đồng hợp pháp có thể làm phát sinh quyền, nghĩa vụ theo thỏa thuận; ngược lại, hành vi xâm phạm tài sản, sức khỏe hoặc danh dự có thể làm phát sinh nghĩa vụ bồi thường. Việc hành vi bị cấm không làm mất hậu quả pháp lý mà thường làm phát sinh hậu quả bất lợi cho người vi phạm."
+},
+{
+"ID": 61,
+"CauHoi": "Giao kết hợp đồng thuê nhà hợp pháp là hành vi pháp lý có thể trực tiếp làm phát sinh quyền và nghĩa vụ giữa bên cho thuê và bên thuê.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Giao dịch dân sự là hợp đồng hoặc hành vi pháp lý đơn phương làm phát sinh, thay đổi hoặc chấm dứt quyền, nghĩa vụ. Khi hợp đồng thuê nhà đáp ứng điều kiện có hiệu lực, bên cho thuê có nghĩa vụ giao tài sản và quyền nhận tiền thuê; bên thuê có quyền sử dụng tài sản và nghĩa vụ trả tiền. Đây là hành vi chủ động hướng tới hậu quả pháp lý."
+},
+{
+"ID": 62,
+"CauHoi": "Hành vi gây thiệt hại trái pháp luật không làm phát sinh hậu quả dân sự nếu người thực hiện không mong muốn phải bồi thường.",
+"DapAnDung": "Sai",
+"GiaiThich": "Hậu quả pháp lý không phụ thuộc hoàn toàn vào mong muốn chủ quan của người vi phạm. Khi có đủ căn cứ trách nhiệm theo pháp luật, hành vi gây thiệt hại có thể làm phát sinh nghĩa vụ bồi thường dù người gây thiệt hại không hề muốn hậu quả đó. Pháp luật gắn trách nhiệm với hành vi và thiệt hại nhằm khôi phục quyền, lợi ích của người bị xâm phạm."
+},
+{
+"ID": 63,
+"CauHoi": "Bản án hoặc quyết định có hiệu lực của Tòa án, cơ quan có thẩm quyền có thể là sự kiện pháp lý làm phát sinh, thay đổi hoặc chấm dứt quan hệ dân sự.",
+"DapAnDung": "Đúng",
+"GiaiThich": "BLDS 2015 thừa nhận quyết định của Tòa án hoặc cơ quan có thẩm quyền là căn cứ xác lập quyền dân sự và trong nhiều trường hợp là căn cứ làm thay đổi, chấm dứt quan hệ. Ví dụ, quyết định tuyên bố một người mất tích, đã chết hoặc bản án công nhận quyền sở hữu đều tạo ra hậu quả dân sự cụ thể. Đây là hành vi pháp lý của cơ quan có thẩm quyền."
+},
+{
+"ID": 64,
+"CauHoi": "Hành vi pháp lý chủ động là hành vi trong đó chủ thể có mục đích, ý chí rõ ràng hướng tới việc làm phát sinh hậu quả pháp lý, và hành vi đó có thể hợp pháp hoặc bất hợp pháp.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Người giao kết hợp đồng mong muốn tạo ra quyền, nghĩa vụ hợp pháp; người cố ý chiếm đoạt tài sản của người khác có thể mong muốn chuyển tài sản về mình dù mục đích đó trái pháp luật. Điểm chung là chủ thể chủ động thực hiện hành vi và hướng tới kết quả nhất định. Tính chủ động không đồng nghĩa với tính hợp pháp."
+},
+{
+"ID": 65,
+"CauHoi": "Hành vi pháp lý thụ động là hành vi không nhằm trực tiếp tạo ra hậu quả pháp lý nhưng pháp luật vẫn gắn với nó hậu quả nhất định.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Giáo trình còn gọi đây là xử sự pháp lý. Người nhặt được tài sản do người khác đánh rơi có thể chỉ đơn thuần thu nhận tài sản chứ không nhằm xác lập một quan hệ pháp luật, nhưng pháp luật vẫn đặt ra nghĩa vụ thông báo, bảo quản, hoàn trả và có thể quy định việc xác lập quyền trong điều kiện nhất định. Hậu quả phát sinh do quy định pháp luật chứ không nhất thiết do mục đích ban đầu."
+},
+{
+"ID": 66,
+"CauHoi": "Hành vi giao kết hợp đồng có hiệu lực và hành vi gây thiệt hại cho tài sản người khác đều có thể làm phát sinh hậu quả pháp lý ngay khi các điều kiện luật định được đáp ứng.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Hợp đồng hợp pháp thường làm phát sinh quyền, nghĩa vụ từ thời điểm giao kết hoặc thời điểm khác do luật, thỏa thuận quy định. Hành vi gây thiệt hại có thể làm phát sinh ngay quan hệ bồi thường khi có đủ căn cứ trách nhiệm. Cả hành vi hợp pháp và bất hợp pháp đều có thể thuộc nhóm hành vi pháp lý phát sinh hậu quả ngay."
+},
+{
+"ID": 67,
+"CauHoi": "Một khoảng thời gian tự nó luôn là sự kiện pháp lý độc lập làm phát sinh quyền sở hữu, không cần gắn với hành vi chiếm hữu hoặc điều kiện nào khác.",
+"DapAnDung": "Sai",
+"GiaiThich": "Thời hạn chỉ có ý nghĩa pháp lý khi được pháp luật gắn với một hành vi hoặc tình huống cụ thể. Xác lập quyền sở hữu theo thời hiệu đòi hỏi người chiếm hữu hoặc được lợi về tài sản không có căn cứ pháp luật phải ngay tình, liên tục và công khai trong suốt thời hạn luật định. Chỉ sự trôi qua của thời gian, không có các điều kiện đi kèm, không tự tạo ra quyền sở hữu."
+},
+{
+"ID": 68,
+"CauHoi": "Người chiếm hữu bất động sản không có căn cứ pháp luật nhưng ngay tình, liên tục và công khai chỉ cần đủ mười năm là đương nhiên trở thành chủ sở hữu theo Điều 236 BLDS 2015.",
+"DapAnDung": "Sai",
+"GiaiThich": "Điều 236 BLDS 2015 quy định thời hạn mười năm đối với động sản và ba mươi năm đối với bất động sản. Ngoài đủ thời gian, việc chiếm hữu còn phải ngay tình, liên tục và công khai, đồng thời không thuộc trường hợp BLDS hoặc luật khác quy định khác. Vì vậy, mười năm không phải thời hạn áp dụng cho bất động sản."
+},
+{
+"ID": 69,
+"CauHoi": "Động đất, núi lửa, sóng thần hoặc lũ lụt có thể là sự biến pháp lý tuyệt đối khi sự khởi phát, phát triển và chấm dứt của chúng nằm ngoài ý chí con người và pháp luật gắn với chúng hậu quả dân sự.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Sự biến tuyệt đối có nguồn gốc tự nhiên và diễn ra độc lập với ý chí chủ quan của con người. Bản thân thiên tai chỉ trở thành sự kiện pháp lý khi nó làm phát sinh hậu quả mà pháp luật dự liệu, chẳng hạn ảnh hưởng đến thực hiện nghĩa vụ, bảo hiểm hoặc trách nhiệm về tài sản. Yếu tố ngoài ý chí phân biệt sự biến tuyệt đối với hành vi pháp lý."
+},
+{
+"ID": 70,
+"CauHoi": "Một vụ cháy rừng khởi phát từ hành vi bất cẩn của con người nhưng sau đó lan rộng ngoài ý muốn của người đó phải được xếp hoàn toàn là sự biến pháp lý tuyệt đối.",
+"DapAnDung": "Sai",
+"GiaiThich": "Trường hợp này có sự khởi phát từ hành vi con người, còn quá trình phát triển và chấm dứt có thể vượt ngoài mong muốn của người gây ra. Theo cách phân loại của giáo trình, đây có thể là sự biến pháp lý tương đối chứ không phải sự biến tuyệt đối. Ngoài hậu quả gắn với sự biến, hành vi bất cẩn ban đầu còn có thể được xem xét riêng để xác định trách nhiệm dân sự."
+}
+]
